@@ -5,3 +5,8 @@ Welcome to the user-guide-namita wiki!
 |# c|c|c|
 ---|---|---
 
+# Energy
+## kinetic energy
+energy of moving objects
+
+
