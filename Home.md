@@ -1,5 +1,9 @@
 Welcome to the user-guide-namita wiki!
 
+[Energy](#Energy)
+[kinetic energy](#kinetic-energy)
+
+
 |# colum|colucolum|colum|
 ---|---|---
 |# c|c|c|
