@@ -13,8 +13,7 @@ Table of content
 ## JASON
 ### HTML
 
-language 2.2
-|col1|col2|col3|col4|
----|---|---|---|---
-|a|b|c|d|
----|---|---|---|---
+
+|colum|colucolum|colum|                  |A|B|C|
+| c|c|c|                                 |D|E|F|
+---|---|---                             ---|---|---
