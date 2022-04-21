@@ -1,5 +1,4 @@
 ![namitasingh](https://github.com/mahatama1234/user-guide-namita/blob/main/Capture.PNG)
-![bb](https://github.com/mahatama1234/user-guide-namita/blob/main/Capture.PNG)
 Table of content
 1. 1.[GitHub](#Github)
 1. 2.[DITA xml](#DITA-xml)
@@ -13,3 +12,7 @@ Table of content
 # API Documentation
 ## JASON
 ### HTML
+
+language 2.2
+|col1|col2|col3|col4|
+---|---|---|---|---
