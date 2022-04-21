@@ -16,3 +16,5 @@ Table of content
 language 2.2
 |col1|col2|col3|col4|
 ---|---|---|---|---
+|a|b|c|d|
+---|---|---|---|---
